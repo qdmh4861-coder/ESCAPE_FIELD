@@ -1,0 +1,241 @@
+:root {
+  color-scheme: dark;
+  --color-black: #090909;
+  --color-surface: #11100f;
+  --color-burgundy: #9e151a;
+  --color-burgundy-bright: #c6282e;
+  --color-gold: #c49a58;
+  --color-cream: #eee3d2;
+  --color-muted: #a7a09a;
+  --content-width: 1640px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  min-width: 1200px;
+  margin: 0;
+  background: var(--color-black);
+  color: #eeeae5;
+  font-family: "Noto Serif KR", "Nanum Myeongjo", "Batang", Georgia, serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button, a { color: inherit; font: inherit; }
+a { text-decoration: none; }
+button { cursor: pointer; }
+
+svg {
+  display: block;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.content-width {
+  width: min(var(--content-width), calc(100% - 120px));
+  margin-inline: auto;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.site-header {
+  position: relative;
+  z-index: 5;
+  height: 88px;
+  background: #080808;
+  border-bottom: 1px solid rgba(255, 255, 255, .06);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(1720px, calc(100% - 120px));
+  height: 100%;
+  margin-inline: auto;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 260px;
+  min-width: 220px;
+  gap: 12px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  background: radial-gradient(circle, #a41f20 42%, #4c1712 44%, #0c0b09 64%);
+  border: 1px solid var(--color-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(181, 26, 27, .45);
+  color: #f0d7a1;
+}
+
+.brand-mark svg {
+  width: 28px;
+  height: 28px;
+  fill: #a51d20;
+  stroke: #e6ca8d;
+  stroke-width: 1.2;
+}
+.brand-mark svg path:first-child { fill: #9c191e; }
+.brand-mark svg path:last-child { fill: none; stroke: #f0d7a1; stroke-width: 1.4; }
+
+.brand-copy { display: flex; flex-direction: column; gap: 3px; }
+.brand-copy strong { font: 600 19px/1.1 Georgia, serif; letter-spacing: .035em; }
+.brand-copy small { color: var(--color-gold); font: 7px/1.2 Arial, sans-serif; letter-spacing: .12em; }
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: clamp(35px, 4vw, 78px);
+}
+
+.main-nav a, .footer-nav a { transition: color .2s ease; }
+.main-nav a { color: #e6e2de; font-size: 15px; letter-spacing: .06em; }
+.main-nav a:hover, .footer-nav a:hover { color: var(--color-gold); }
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 0 0 290px;
+  gap: 20px;
+}
+
+.icon-button {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 30px;
+  padding: 0;
+  background: none;
+  border: 0;
+  color: #eeeae5;
+}
+
+.icon-button svg { width: 20px; height: 20px; }
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 28px;
+  border-radius: 30px;
+  gap: 18px;
+  font-size: 15px;
+  letter-spacing: .03em;
+  transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+}
+
+.button span { font: 21px/1 Arial, sans-serif; }
+.button-red { background: linear-gradient(110deg, #a81b20, #c1262b); border: 1px solid #d03a38; color: #fff; }
+.button-red:hover { background: #d03236; }
+.button-dark { background: #211815; border: 1px solid rgba(222, 181, 129, .16); color: #f1e7dc; }
+.button-dark:hover { background: #38241e; }
+.button-outline { background: rgba(15, 11, 10, .45); border: 1px solid var(--color-burgundy-bright); color: #f0e5db; }
+.button-outline:hover { background: var(--color-burgundy); }
+
+.header-booking {
+  min-width: 150px;
+  min-height: 52px;
+  padding-inline: 25px;
+  border-radius: 28px;
+  font: 14px/1.2 sans-serif;
+}
+
+.section-dark { position: relative; background: var(--color-black); }
+.section-heading { position: relative; z-index: 1; text-align: center; }
+.section-heading h2 {
+  margin: 0;
+  color: #e5ddd3;
+  font-size: 39px;
+  font-weight: 500;
+  letter-spacing: .08em;
+  line-height: 1.45;
+}
+
+.section-heading > p:not(.ornament) {
+  margin: 7px 0 0;
+  color: #8e8882;
+  font-size: 16px;
+  letter-spacing: .03em;
+}
+
+.paper-edge {
+  position: absolute;
+  z-index: 2;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 34px;
+  background: url("../images/torn-edge-strip.png") center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+.decor {
+  display: block;
+  pointer-events: none;
+}
+
+.site-footer {
+  min-height: 300px;
+  background: #080808;
+  border-top: 1px solid rgba(255, 255, 255, .07);
+}
+
+.footer-inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 300px;
+  padding-bottom: 48px;
+}
+
+.footer-brand { flex-basis: 280px; }
+.footer-nav { display: flex; align-items: center; gap: 42px; color: #aaa39d; font-size: 13px; }
+.social-links { display: flex; align-items: center; gap: 26px; color: #d8d2cc; }
+.social-links a { display: grid; place-items: center; width: 24px; height: 24px; }
+.social-links svg { width: 20px; height: 20px; }
+
+.copyright {
+  position: absolute;
+  right: 0;
+  bottom: 28px;
+  left: 0;
+  margin: 0;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, .08);
+  color: #77716c;
+  font: 11px/1.4 Arial, sans-serif;
+}
+
+@media (max-width: 1450px) {
+  .header-inner, .content-width { width: calc(100% - 80px); }
+  .main-nav { gap: 28px; }
+  .brand { flex-basis: 220px; }
+  .header-actions { flex-basis: 250px; gap: 14px; }
+}

@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>ESCAPE FIELD | 테마 목록</title>
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body class="theme-page">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#" aria-label="ESCAPE FIELD 홈">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 26 8v7c0 6-4 10-10 14C10 25 6 21 6 15V8l10-5Z"></path><path d="M11 11h10M11 16h8M11 21h10"></path></svg></span>
+        <span class="brand-copy"><strong>ESCAPE FIELD</strong><small>PREMIUM ESCAPE ROOM</small></span>
+      </a>
+      <nav class="main-nav" aria-label="주 메뉴">
+        <a href="#theme-list">테마소개</a><a href="#">예약하기</a><a href="#">이벤트</a><a href="#">리뷰</a><a href="#">매장안내</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" type="button" aria-label="검색"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"></circle><path d="m15.5 15.5 4.2 4.2"></path></svg></button>
+        <button class="icon-button" type="button" aria-label="마이페이지"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.2"></circle><path d="M5.5 20c.5-3.6 2.7-5.5 6.5-5.5s6 1.9 6.5 5.5"></path></svg></button>
+        <button class="icon-button" type="button" aria-label="관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+        <a class="button button-red header-booking" href="#">예약하기 <span aria-hidden="true">›</span></a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="theme-hero" aria-labelledby="theme-title">
+      <img class="theme-hero-side theme-hero-left" src="images/theme-hero-left.png" alt="">
+      <img class="theme-hero-center" src="images/theme-hero-center.png" alt="">
+      <img class="theme-hero-side theme-hero-right" src="images/theme-hero-right.png" alt="">
+      <a class="theme-feature-link" href="#theme-list" aria-label="상세보기"></a>
+      <h1 class="visually-hidden" id="theme-title">테마 목록</h1>
+    </section>
+
+    <section class="theme-listing" id="theme-list" aria-label="방탈출 테마 목록">
+      <div class="theme-toolbar">
+        <div class="genre-filter" role="group" aria-label="장르 필터">
+          <button class="genre-option is-active" type="button" aria-pressed="true">전체</button>
+          <button class="genre-option" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="5.5"></circle><path d="m14 14 5 5M6 7l2-2"></path></svg>추리</button>
+          <button class="genre-option" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18V9a5 5 0 0 1 10 0v9l2 2H5l2-2ZM10 21h4"></path><circle cx="10" cy="10" r=".6"></circle><circle cx="14" cy="10" r=".6"></circle></svg>공포</button>
+          <button class="genre-option" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 19 9-9M13 5l1-2 1.2 2.8L18 7l-2.8 1.2L14 11l-1.2-2.8L10 7l2.8-1.2L13 5ZM5 4l.7-1.5L6.5 4l1.5.7-1.5.8-.8 1.5-.7-1.5L3.5 4.7 5 4Z"></path></svg>판타지</button>
+          <button class="genre-option" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M15.5 8.5a5 5 0 1 0 .4 6.7M12 7v5l3 2"></path></svg>스릴러</button>
+          <button class="genre-option" type="button" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><path d="M4 9h16M8 4v5m4-5v5M8 13h8M8 16h5"></path></svg>드라마</button>
+        </div>
+
+        <span class="toolbar-divider" aria-hidden="true"></span>
+
+        <div class="difficulty-filter" role="group" aria-label="난이도">
+          <span class="difficulty-title">난이도</span>
+          <label class="difficulty-option"><input type="checkbox" aria-label="난이도 1"><span class="filter-check" aria-hidden="true"></span><span class="difficulty-stars"><span>★</span><span>☆</span><span>☆</span></span></label>
+          <label class="difficulty-option"><input type="checkbox" aria-label="난이도 2"><span class="filter-check" aria-hidden="true"></span><span class="difficulty-stars"><span>★</span><span>★</span><span>☆</span></span></label>
+          <label class="difficulty-option"><input type="checkbox" aria-label="난이도 3"><span class="filter-check" aria-hidden="true"></span><span class="difficulty-stars"><span>★</span><span>★</span><span>★</span></span></label>
+        </div>
+
+        <label class="sort-control">
+          <span class="visually-hidden">정렬 기준</span>
+          <select aria-label="정렬 기준"><option>최신순</option><option>인기순</option><option>난이도순</option></select>
+        </label>
+      </div>
+
+      <p class="theme-count">총 <strong>24</strong>개의 테마</p>
+
+      <div class="theme-grid">
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-01.png" alt="책상 위 회중시계와 오래된 책">
+          <span class="theme-genre genre-mystery">추리</span>
+          <h2 class="theme-card-title">사라진 시간</h2>
+          <p class="theme-card-description">멈춰버린 시간, 사라진 사람...<br>그날의 진실을 찾아라!</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 2">★★<i>☆</i></span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~4인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="사라진 시간 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-02.png" alt="달빛 아래 오래된 저택">
+          <span class="theme-genre genre-horror">공포</span>
+          <h2 class="theme-card-title">저택의 초대</h2>
+          <p class="theme-card-description">밤이되면 다시 깨어나는...<br>그 저택의 비밀</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 3">★★★</span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~6인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="저택의 초대 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-03.png" alt="보랏빛 빛이 감도는 마법의 문">
+          <span class="theme-genre genre-fantasy">판타지</span>
+          <h2 class="theme-card-title">잊힌 세계</h2>
+          <p class="theme-card-description">닫혀 있던 문이 열리고,<br>또 다른 세계가 펼쳐진다.</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 1">★<i>☆☆</i></span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~4인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="잊힌 세계 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-04.png" alt="붉은 실과 사진으로 가득한 연구소 수사판">
+          <span class="theme-genre genre-thriller">스릴러</span>
+          <h2 class="theme-card-title">비밀 연구소</h2>
+          <p class="theme-card-description">외부와 단절된 연구소,<br>그곳에 숨겨진 실험의 진실은?</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 3">★★★</span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~6인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="비밀 연구소 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-05.png" alt="불빛과 불꽃으로 장식된 서커스 천막">
+          <span class="theme-genre genre-drama">드라마</span>
+          <h2 class="theme-card-title">마지막 축제</h2>
+          <p class="theme-card-description">언젠가 끝날 줄 알았던<br>그날의 축제, 그리고 남겨진 이야기</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 2">★★<i>☆</i></span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~4인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="마지막 축제 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-06.png" alt="깊은 바닷속 난파선">
+          <span class="theme-genre genre-mystery">추리</span>
+          <h2 class="theme-card-title">바다의 유산</h2>
+          <p class="theme-card-description">가라앉은 배 안에 남겨진<br>보물과 진실을 찾아서...</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 2">★★<i>☆</i></span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~6인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="바다의 유산 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-07.png" alt="마법의 숲에 서 있는 오래된 나무">
+          <span class="theme-genre genre-fantasy">판타지</span>
+          <h2 class="theme-card-title">시간의 나무</h2>
+          <p class="theme-card-description">시간을 되돌릴 수 있다면...<br>당신은 무엇을 바꾸고 싶은가?</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 2">★★<i>☆</i></span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~4인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="시간의 나무 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-08.png" alt="폐허가 된 병원 복도">
+          <span class="theme-genre genre-horror">공포</span>
+          <h2 class="theme-card-title">폐병원</h2>
+          <p class="theme-card-description">버려진 병원에서 들려오는<br>지금도 끝나지 않은 이야기...</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 3">★★★</span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~6인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="폐병원 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-09.png" alt="철창으로 막힌 수용소 방">
+          <span class="theme-genre genre-thriller">스릴러</span>
+          <h2 class="theme-card-title">탈출 : 수용소</h2>
+          <p class="theme-card-description">이곳을 나가는 방법은 오직 하나,<br>지금, 탈출하라!</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 3">★★★</span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~6인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="탈출 : 수용소 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-10.png" alt="촛불과 오래된 책이 놓인 가문의 서재">
+          <span class="theme-genre genre-mystery">추리</span>
+          <h2 class="theme-card-title">가문의 비밀</h2>
+          <p class="theme-card-description">대대로 내려온 가문과<br>감춰진 유산의 진실...</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 2">★★<i>☆</i></span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~4인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="가문의 비밀 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-11.png" alt="불빛이 켜진 회전목마">
+          <span class="theme-genre genre-drama">드라마</span>
+          <h2 class="theme-card-title">추억의 회전목마</h2>
+          <p class="theme-card-description">멈춰버린 회전목마,<br>그곳에 남겨진 약속...</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 2">★★<i>☆</i></span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~4인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="추억의 회전목마 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+
+        <article class="theme-card">
+          <img class="theme-poster" src="images/theme-card-12.png" alt="어두운 서재에 놓인 낡은 인형">
+          <span class="theme-genre genre-horror">공포</span>
+          <h2 class="theme-card-title">인형의 방</h2>
+          <p class="theme-card-description">지금도 누군가가<br>당신을 지켜보고 있다...</p>
+          <div class="theme-card-divider"></div>
+          <p class="theme-card-level"><span>난이도</span><span class="card-stars" aria-label="난이도 3">★★★</span></p>
+          <div class="theme-card-meta"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"></circle><path d="M3.5 20v-1.5a5.5 5.5 0 0 1 11 0V20M16 5.5a3 3 0 0 1 0 5.8M17 14a4.5 4.5 0 0 1 3.5 4.4V20"></path></svg>2~6인</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7v5l3 2"></path></svg>60분</span></div>
+          <button class="theme-like" type="button" aria-label="인형의 방 관심 테마"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 8.7c0 4.3-8 9.6-8 9.6S4 13 4 8.7a4 4 0 0 1 7.3-2.2L12 7l.7-.5A4 4 0 0 1 20 8.7Z"></path></svg></button>
+          <div class="theme-card-actions"><button type="button">상세보기</button><button type="button">예약하기</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="theme-bottom" aria-label="테마 목록 하단 장식">
+      <img class="theme-bottom-scene" src="images/theme-bottom-scene.png" alt="">
+      <nav class="theme-pagination" aria-label="테마 페이지 이동">
+        <button type="button" aria-label="이전 페이지"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 5-7 7 7 7"></path></svg></button>
+        <button class="is-current" type="button" aria-current="page">1</button>
+        <button type="button">2</button>
+        <button type="button" aria-label="다음 페이지"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 5 7 7-7 7"></path></svg></button>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner content-width">
+      <a class="brand footer-brand" href="#" aria-label="ESCAPE FIELD 홈"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 3 26 8v7c0 6-4 10-10 14C10 25 6 21 6 15V8l10-5Z"></path><path d="M11 11h10M11 16h8M11 21h10"></path></svg></span><span class="brand-copy"><strong>ESCAPE FIELD</strong><small>PREMIUM ESCAPE ROOM</small></span></a>
+      <nav class="footer-nav" aria-label="푸터 메뉴"><a href="#">회사 소개</a><a href="#">이용약관</a><a href="#">개인정보처리방침</a><a href="#">고객센터</a><a href="#">FAQ</a></nav>
+      <div class="social-links" aria-label="소셜 미디어">
+        <a href="#" aria-label="인스타그램"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.8" r=".7"></circle></svg></a>
+        <a href="#" aria-label="유튜브"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8.2a2.8 2.8 0 0 0-2-2C17.3 5.7 12 5.7 12 5.7s-5.3 0-7 .5a2.8 2.8 0 0 0-2 2A27 27 0 0 0 2.6 12a27 27 0 0 0 .4 3.8 2.8 2.8 0 0 0 2 2c1.7.5 7 .5 7 .5s5.3 0 7-.5a2.8 2.8 0 0 0 2-2A27 27 0 0 0 21.4 12a27 27 0 0 0-.4-3.8Z"></path><path d="m10 9 5 3-5 3Z"></path></svg></a>
+        <a href="#" aria-label="카카오톡"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4c-5 0-9 3.1-9 7 0 2.2 1.4 4.2 3.6 5.5L5.5 21l5-2.7c.5.1 1 .1 1.5.1 5 0 9-3.1 9-7s-4-7.4-9-7.4Z"></path><path d="m8 10 1.1 4M8.5 11h3M14 10v4m0-2 2.5 2"></path></svg></a>
+      </div>
+      <p class="copyright">© 2026 ESCAPE FIELD. All Rights Reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
